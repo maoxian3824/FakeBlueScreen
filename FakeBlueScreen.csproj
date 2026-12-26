@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationIcon>Assets\fake-bsod.ico</ApplicationIcon>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="QRCoder" Version="1.10.0" />
+    <EmbeddedResource
+      Include="Assets\qrcode5.bmp"
+      LogicalName="FakeBlueScreen.Assets.qrcode5.bmp"
+      Condition="Exists('Assets\qrcode5.bmp')"
+    />
+  </ItemGroup>
+</Project>
